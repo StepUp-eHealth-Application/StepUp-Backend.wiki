@@ -1,4 +1,4 @@
-Allgemein lässt sich sagen, dass in Englisch programmiert wird, sprich alle Bezeichner und Kommentare sind in Englisch zu verfassen.
+Es wird in Englisch programmiert, sprich alle Variablen, Funktionen und Kommentare sind in Englisch zu verfassen.
 
 # Java Code Style
 Es sollten die Standardeinstellungen von Android Studio IDE verwendet werden.
@@ -52,7 +52,3 @@ public class Foo {
     }
 }
 ```
-
-# Verbesserungen & Änderungen
-- Verbesserungsvorschläge sind Wilkommen
-- Bei Änderungen sind schon Geschehene Pull Requests etc. nicht zu verändern.
